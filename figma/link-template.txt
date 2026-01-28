@@ -1,0 +1,38 @@
+Protótipo do Relatório – Power BI (UX Focus)
+
+Ferramenta: Figma
+
+Objetivo:
+Este protótipo foi criado para planejar o layout, a navegação e a experiência do usuário
+antes da implementação final no Power BI.
+
+Estrutura do Protótipo:
+- Página 1: Visão Geral Financeira
+  • KPIs principais (Receita, Lucro, Margem)
+  • Evolução da Receita Mensal
+  • Divisão de Receita por Categoria
+
+- Página 2: Detalhamento de Vendas
+  • Matriz de Vendas por Categoria
+  • Vendas por Vendedor
+  • Gráfico de Produtos
+  • Segmentadores (Ano e Região)
+
+- Página 3: Análise Complementar
+  • Indicador de Satisfação (Gauge)
+  • Comparativo de Desempenho (Ano Atual x Ano Anterior)
+  • Crescimento por Canal
+  • Análise de Estoque
+
+Decisões de UX:
+- Posicionamento de KPIs no topo para leitura rápida
+- Uso de contraste para destacar informações críticas
+- Navegação por botões para facilitar a exploração
+- Layout consistente entre as páginas
+
+Link do Protótipo (Figma):
+👉 https://www.figma.com/file/SEU_LINK_AQUI
+
+Observação:
+O layout do Figma foi utilizado como referência visual
+para a construção do relatório no Power BI.

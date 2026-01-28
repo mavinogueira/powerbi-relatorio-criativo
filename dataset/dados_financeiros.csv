@@ -1,0 +1,10 @@
+Mes,Categoria,Canal,Vendedor,Produto,Quantidade_Vendida,Receita,Lucro
+2024-01,Eletrônicos,Online,Ana,Produto A,1200,150000,35000
+2024-01,Vestuário,Loja Física,Carlos,Produto B,980,98000,22000
+2024-01,Alimentos,Distribuidor,Bruna,Produto C,1500,87000,18000
+2024-02,Eletrônicos,Online,Ana,Produto A,1350,170000,42000
+2024-02,Vestuário,Loja Física,Carlos,Produto B,1100,105000,25000
+2024-02,Alimentos,Distribuidor,Diego,Produto D,1600,92000,21000
+2024-03,Eletrônicos,Online,Bruna,Produto A,1400,180000,45000
+2024-03,Vestuário,Loja Física,Ana,Produto B,1150,110000,26000
+2024-03,Alimentos,Distribuidor,Carlos,Produto C,1700,99000,24000
